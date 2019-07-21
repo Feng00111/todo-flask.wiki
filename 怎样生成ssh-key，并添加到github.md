@@ -58,7 +58,7 @@ $ clip < ~/.ssh/id_rsa.pub
 
 2. 单击“Clone or download”
 
-3. 如果链接，以 `https://github.com/` 开头，则点击弹窗右上角 "Use SSH"，链接变为`git@github.com:`开头。
+3. 如果链接，以 `https://github.com/` 开头，则点击弹窗右上角 "Use SSH"，将链接变为`git@github.com:`开头。
 
 4. 复制`git@github.com:`开头的链接，在cmd 或 git bash 中，输入:```git clone "你复制的链接"```
 ```

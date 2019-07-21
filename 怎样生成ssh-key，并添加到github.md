@@ -51,10 +51,10 @@ $ clip < ~/.ssh/id_rsa.pub
 8. 如果出现提示，请确认您的GitHub密码。
 
 ## 第四步，使用 SSH 来 clone 代码
-1. 进入到项目仓库页面
-```
-本仓库: [todo-flask](https://github.com/Feng00111/todo-flask)
-```
+1. 进入到你的项目仓库页面
+
+> 如，本仓库: [todo-flask](https://github.com/Feng00111/todo-flask)
+
 
 2. 单击“Clone or download”
 
